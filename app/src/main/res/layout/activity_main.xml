@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0B0A11"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:background="@drawable/logo_bg"
+            android:text="M"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="10dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MOTIONX STUDIO"
+                android:textColor="#F7F3FF"
+                android:textStyle="bold"
+                android:textSize="14sp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MOTION GRAPHICS EDITOR"
+                android:textColor="#9D96AE"
+                android:textSize="9sp"
+                android:letterSpacing="0.12"/>
+        </LinearLayout>
+        <TextView
+            android:id="@+id/projectStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PROJECT 01"
+            android:textColor="#C7B4FF"
+            android:textSize="10sp"
+            android:background="@drawable/chip_bg"
+            android:padding="8dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EDITOR"
+        android:textColor="#BBA6F5"
+        android:textStyle="bold"
+        android:textSize="10sp"
+        android:letterSpacing="0.16"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="8dp"/>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:minHeight="180dp"
+        android:background="@drawable/panel_bg"
+        android:padding="10dp">
+        <com.motionx.studio.EditorView
+            android:id="@+id/editorView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PREVIEW  •  16:9"
+            android:textColor="#8E879D"
+            android:textSize="9sp"
+            android:layout_gravity="top|start"
+            android:padding="5dp"/>
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/timeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00.00 / 00:10.00"
+            android:textColor="#D8CCF2"
+            android:textSize="12sp"/>
+        <Button
+            android:id="@+id/playButton"
+            android:layout_width="48dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="18dp"
+            android:text="▶"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#895CE6"
+            android:minWidth="0"
+            android:padding="0"/>
+        <Button
+            android:id="@+id/resetButton"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginStart="8dp"
+            android:text="RESET"
+            android:textSize="10sp"
+            android:textColor="#D9CFFF"
+            android:backgroundTint="#282238"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="LAYERS &amp; TIMELINE"
+            android:textColor="#CFC4E7"
+            android:textStyle="bold"
+            android:textSize="10sp"/>
+        <Button
+            android:id="@+id/addTextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:text="+ TEXT"
+            android:textSize="10sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6845B5"/>
+        <Button
+            android:id="@+id/addShapeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:layout_marginStart="6dp"
+            android:text="+ SHAPE"
+            android:textSize="10sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3B3153"/>
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:fillViewport="true"
+        android:scrollbars="horizontal">
+        <LinearLayout
+            android:id="@+id/layerContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="#15121F"
+            android:padding="5dp"/>
+    </HorizontalScrollView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MotionX Studio  •  Native Android prototype 0.1.0"
+        android:textColor="#777084"
+        android:textSize="9sp"
+        android:gravity="center"
+        android:paddingTop="8dp"/>
+</LinearLayout>
